@@ -221,7 +221,7 @@ Prepare for questions that modify the original design.
 > **Candidate**: "It's easier to access a file on the disk than from the database. We can partially read BLOBs and provide the content as a stream but it might not be sufficient in the general case."
 
 > **Interviewer**: "How would you handle downloading sensitive information?"  
-> **Candidate**: "We might introduce an "encrypted" File Store implementation and encrypt a fully-received file in post-processing.  Consider using platform-specific encryption APIs (e.g., `CryptoKit` on iOS, `Jetpack Security` on Android). Not sure if we can do it on the fly - don't have much experience working with encryption libraries."
+> **Candidate**: "We might introduce an "encrypted" File Store implementation and encrypt a fully-received file in post-processing. Consider using platform-specific encryption APIs (e.g., `CryptoKit` on iOS, Keystore for encryption key management on Android). Not sure if we can do it on the fly - don't have much experience working with encryption libraries."
 
 > **Interviewer**: "How would you change your design to support download requests of different priorities? For example, user-critical, UI-critical, UI-non-critical, low-priority?"  
 > **Candidate**: "The first option: update Download Dispatcher to use a priority queue; the second option: configure on the File Downloader instance level and maintain different instances based on the priority (would also require synchronization between instances). The priority information could be included in a Download Request."
