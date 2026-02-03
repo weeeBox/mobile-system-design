@@ -53,7 +53,7 @@ Leverage standard headers to let the server control caching behavior.
 
 ## 6. Security Considerations
 -   **Sensitive Data:** Never cache PII (Personally Identifiable Information), auth tokens, or payment details in plain text on disk.
--   **Encryption:** Use `EncryptedSharedPreferences` / `Jetpack Security` (Android) or `Keychain` / `File Protection` (iOS).
+-   **Encryption:** On Android, prefer `Keystore` for encryption key management. On iOS, use `Keychain` / `File Protection`.
 -   **Snapshots:** Be aware that the OS might take snapshots of the UI (which includes cached data) for the app switcher. Mask sensitive fields.
 
 ## 7. Common Pitfalls
