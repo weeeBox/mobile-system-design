@@ -123,7 +123,7 @@ _Still not sure?_ Ask the interviewer if they want a diagram or prefer to jump i
 ## Deep Dive: Tweet Feed Flow
 The interviewer might focus on a specific component, like "Tweet Feed Flow". Discuss:
 
-- **Architecture patterns:** MVP, MVVM, MVI, Clean Architecture, Redux. MVC is generally discouraged. Choose a well-known pattern for easier onboarding.
+- **Architecture patterns:** MVP, MVVM, MVI, Clean Architecture, Redux. These are all well-tested popular flavors of MVC. Rolling your own flavor of MVC is generally discouraged. Choose a well-known pattern for easier onboarding.
 - **Pagination:** Essential for infinite scrolling. (See Pagination section).
 - **Dependency injection:** Improves module isolation and testability.
 - **Image Loading:** Discuss low-res placeholders, full-res loading, and scrolling performance.
